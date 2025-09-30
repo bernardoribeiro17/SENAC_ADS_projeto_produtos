@@ -11,6 +11,7 @@
     <a href="cadastrar.php" class="btn btn-edit">+ Novo Produto</a>
 
     <?php
+    
     // Configuração da paginação
     $itensPorPagina = 5;
     $paginaAtual = isset($_GET['pagina']) ? (int)$_GET['pagina'] : 1;
